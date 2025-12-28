@@ -1,0 +1,5 @@
+{
+  "name": "GrayChat",
+  "description": "A high-fidelity ChatGPT-like interface powered by the Gemini API, featuring streaming responses, chat history, and model switching.",
+  "requestFramePermissions": []
+}
